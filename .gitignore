@@ -1,0 +1,7 @@
+node_modules
+dist
+avances
+.vercel
+view.html
+src/view.js
+.env*
