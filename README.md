@@ -28,4 +28,4 @@ WASD to move, Shift to dodge (hold to run), Space to jump, click to attack, Q E 
 
 World, characters, names, story and music are original. Sand, rock, wood, plaster and metal textures and the boulders come from [Poly Haven](https://polyhaven.com) (CC0). Type: Grenze and Grenze Gotisch (OFL).
 
-By Juan José Holguín.
+By Juan José Holguín. Made with the help of AI tools.
